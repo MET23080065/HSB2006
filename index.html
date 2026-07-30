@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danh sách công việc</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📋 Danh sách công việc của tôi</h1>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <input 
+                    type="text" 
+                    id="taskInput" 
+                    class="task-input" 
+                    placeholder="Nhập công việc mới..."
+                    autocomplete="off"
+                >
+                <button id="addBtn" class="add-btn">Thêm</button>
+            </div>
+
+            <div class="error-message" id="errorMessage"></div>
+
+            <section class="tasks-section">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Tất cả</button>
+                    <button class="filter-btn" data-filter="active">Chưa hoàn thành</button>
+                    <button class="filter-btn" data-filter="completed">Hoàn thành</button>
+                </div>
+
+                <ul class="task-list" id="taskList">
+                    <!-- Công việc sẽ được thêm vào đây -->
+                </ul>
+
+                <div class="empty-state" id="emptyState">
+                    <p>Không có công việc nào. Hãy thêm một công việc mới!</p>
+                </div>
+            </section>
+
+            <footer class="task-footer">
+                <span id="taskCount">0 công việc</span>
+                <button id="clearCompleted" class="clear-btn">Xóa hoàn thành</button>
+            </footer>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
